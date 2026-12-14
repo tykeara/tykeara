@@ -1,8 +1,13 @@
-- 👋 Hi, I’m @tykeara
-- 👀 I’m interested in Coding
-- 🌱 I’m currently learning Python
-- 💞️ I’m looking to collaborate on beginner HTML, Python  projects
-- 📫 How to reach me Via direct message on here
+### Hi, I'm Tykeara
+
+Cybersecurity student focused on cloud security and threat detection. I build small tools to learn how attacks show up in logs and how to catch them.
+
+**Currently**
+- Building a Cloud Attack Detector that flags suspicious activity in cloud logs
+- Studying for CompTIA Security+
+- Looking for entry-level security engineering and SOC roles
+
+**Tools:** Python, Linux, Git, AWS, SQL, HTML/CSS
 
 <!---
 tykeara/tykeara is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
